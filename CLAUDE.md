@@ -1,9 +1,7 @@
 # CLAUDE.md
 
-Este arquivo é um alias para o `AGENTS.md`, seguindo a mesma ideia usada no DIO Agent.
+Este projeto segue o padrão aberto **AGENTS.md** como fonte única de verdade (integrando o **DIO Agent** e o contexto da marca **FYS**).
 
-Para orientar o comportamento do agente neste repositório, leia e siga as instruções de:
+Todas as instruções do agente estão no arquivo `AGENTS.md`, importado abaixo. Não há configuração separada para o Claude Code: o que vale para qualquer harness vale aqui também.
 
-```text
-AGENTS.md
-```
+@AGENTS.md

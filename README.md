@@ -114,23 +114,21 @@ Ideias:
 
 ---
 
-## 🤖 Usando com o DIO Agent
+## 🤖 DIO Agent Integrado
 
-Você pode usar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) como mentor para pensar, organizar e revisar seu projeto final.
+Este repositório já traz o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) integrado diretamente ao contexto da **FYS** para acompanhar você como mentor na construção do seu projeto final — no Google Antigravity, Claude Code ou qualquer harness compatível com `AGENTS.md`.
 
-Este repo entra como **contexto de apoio**. O DIO Agent analisa o material, entende os desafios da FYS e ajuda você a escolher um recorte para criar sua própria entrega.
+Ele reúne a base de conhecimento da live, a skill da marca (`fys-brand`) e as skills de mentoria da DIO (`study-plan`, `unblock-challenge`, `explain-concept`, `web-search`, `portfolio-review`, `ai-builder-path` e `generate-pdf`).
 
 ### Prompt para começar
 
-Copie e cole este prompt no DIO Agent:
+Abra esta pasta no seu harness e envie:
 
 ```text
 Oi, DIO Agent! Estou fazendo o desafio "Copiloto de Vendas com IA para Atendimento ao Cliente"
-e quero usar este repositório da FYS como inspiração:
+com o contexto da FYS aqui no repositório.
 
-https://github.com/digitalinnovationone/copiloto-vendas-ia-atendimento-cliente-fys
-
-Pode analisar esse repo e me ajudar a escolher uma ideia simples para o meu projeto?
+Pode me ajudar a escolher uma ideia simples para o meu projeto?
 
 Quero entender qual desafio posso explorar, como a IA poderia ajudar
 e o que eu posso colocar no README da minha entrega.
@@ -145,18 +143,39 @@ Me guie passo a passo, sem fazer o projeto inteiro por mim.
 ```text
 copiloto-vendas-ia-atendimento-cliente-fys/
 ├── README.md
-├── AGENTS.md
-├── CLAUDE.md
-└── knowledge/
-    └── transcricao-live-fys.txt
+├── AGENTS.md                        # Instruções unificadas (DIO Agent + contexto FYS)
+├── CLAUDE.md                        # Importa AGENTS.md para o Claude Code
+├── .gitignore
+├── agent/
+│   ├── persona.md                   # Personalidade e tom de mentoria do DIO Agent
+│   └── knowledge/
+│       ├── dio-platform.md          # Contexto sobre a plataforma DIO e Carreiras
+│       └── learning-experiences.md  # Formatos educacionais da DIO
+├── docs/
+│   ├── glossary.md                  # Glossário de termos de IA e agentes
+│   └── youcom-mcp.md                # Guia opcional de busca web via MCP
+├── knowledge/
+│   └── transcricao-live-fys.txt     # Transcrição da live FYS
+└── .agents/
+    └── skills/
+        ├── README.md
+        ├── fys-brand/               # Base da marca FYS, produtos e FYSologia
+        ├── study-plan/              # Organização de planos de estudo
+        ├── unblock-challenge/       # Dicas graduais para destravar desafios
+        ├── explain-concept/         # Explicações didáticas passo a passo
+        ├── web-search/              # Pesquisa web fundamentada em fontes
+        ├── portfolio-review/        # Feedback de portfólio e GitHub
+        ├── ai-builder-path/         # Orientação na Carreira AI Builder
+        └── generate-pdf/            # Exportação de conteúdos para PDF
 ```
 
-A estrutura é mínima de propósito. A ideia é focar no projeto, não em criar pasta para guardar pasta.
-
-- O `README.md` explica o contexto e sugere desafios;
-- O `AGENTS.md` orienta agentes de IA a usarem este repo como contexto;
-- O `CLAUDE.md` funciona como alias para o `AGENTS.md`;
-- A pasta `knowledge/` guarda a transcrição da live.
+- O `README.md` explica o desafio da FYS, a estrutura e como começar;
+- O `AGENTS.md` unifica o papel do DIO Agent com o contexto e as regras da FYS;
+- O `CLAUDE.md` funciona como atalho para o `AGENTS.md`;
+- A pasta `agent/` guarda a persona e o conhecimento sobre a DIO;
+- A pasta `docs/` traz o glossário e a configuração opcional do MCP do You.com;
+- A pasta `knowledge/` guarda a transcrição da live da FYS;
+- A pasta `.agents/skills/` reúne as 8 skills carregadas sob demanda pelo agente.
 
 ---
 
