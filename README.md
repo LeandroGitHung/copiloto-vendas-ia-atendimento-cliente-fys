@@ -196,3 +196,9 @@ Você não precisa criar uma aplicação completa. Pode entregar um protótipo, 
 O importante é mostrar que você entendeu o problema e usou IA para propor algo útil.
 
 Bons estudos e bora tirar a FYS do modo “quem?” para o modo “ah, essa eu conheço” 🚀
+
+---
+
+## ✅ O Que Foi Entregue no Projeto Final
+
+O meu projeto é um chatbot de dúvidas da FYS criado para ajudar Vendedor e Clientes as duvidas com FYS. Na hora de montar as instruções da IA, o detalhe mais importante que eu percebi foi é necessário uma base para que a mesma saiba o que responder, então montei uma skill baseado no site da FYS!
